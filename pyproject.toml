@@ -1,0 +1,24 @@
+[project]
+name = "quant-gauntlet"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "arch>=9.0.0",
+    "duckdb>=2.0.1",
+    "matplotlib>=3.11.2",
+    "numba>=0.68.1",
+    "numpy>=2.5.5",
+    "polars>=2.2.0",
+    "pyarrow>=27.0.0",
+    "requests>=2.34.2",
+    "scipy>=1.18.1",
+    "statsmodels>=0.15.0",
+]
+
+[dependency-groups]
+dev = [
+    "hypothesis>=6.177.3",
+    "mypy>=2.5.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
