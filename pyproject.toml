@@ -1,7 +1,7 @@
 [project]
 name = "quant-gauntlet"
 version = "0.1.0"
-requires-python = ">=3.14"
+requires-python = ">=3.12,<3.13"
 dependencies = [
     "arch>=9.0.0",
     "duckdb>=2.0.1",
