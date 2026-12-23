@@ -1,2 +1,11 @@
 ]633;E;for f in data/raw/*.zip\x3b do   echo "$(date -u +%F),$base/$(basename $f),$(sha256sum $f | cut -d' ' -f1)"\x3b done >> data_manifest/binance.csv;419442c4-ec76-46d0-b015-08bca4bee00d]633;C2026-12-23,https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2024-12.zip,82ec90210f492694b9d01722f97f579108ee787968b8485b53d736ea735700da
 2026-12-23,https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2025-01.zip,3a3eb1b723d944deb4dbef5ae361bbe39340a17fe987fe22e397ef03dca268d2
+2026-12-23,https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2020-01.zip,b77d84cc335299783f64e6ef845ffbab6cc6198a2c396cc1c2c6f8dd1a9db5a5
+2026-12-23,https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2020-02.zip,808ebfc66e77113d4d5f4ead3a5e0eab4404b62548fa786b07830a4d73972152
+2026-12-23,https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2020-03.zip,26a062af0efb4dbba71fa3db7a041629ee7cc4cf636ed13a98bf90f8fe0e1d0d
+2026-12-23,https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1d/ETHUSDT-1d-2020-01.zip,60eb92d3c0010521ae0a80855f59aa1018b390492e5ee2fa9f1916afcf99bfc0
+2026-12-23,https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1d/ETHUSDT-1d-2020-02.zip,a4927f2f99a99becee21abc71c16d4c8f44262f8f7d86c937a16b871071acfc1
+2026-12-23,https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1d/ETHUSDT-1d-2020-03.zip,f9e9b8e0f556d30c624b9f8fc623dd366f29d9da7082c48b3f8ada4105ca81b3
+2026-12-23,https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/1d/DOGEUSDT-1d-2020-01.zip,bb1f41afbd49413f1852c8502d26cffa6624c9a108063e8482b77607df8f4a35
+2026-12-23,https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/1d/DOGEUSDT-1d-2020-02.zip,56246edcb7c9d8add7e8ef06e25fb2a19403f574806b9a7f07a053dc6b7f59dc
+2026-12-23,https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/1d/DOGEUSDT-1d-2020-03.zip,755a96eb89290519063268c6ee9ad1b651dc3d7e76c7c258b6d6ac85e2f4f65d

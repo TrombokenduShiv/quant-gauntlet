@@ -1,0 +1,16 @@
+
+2020-02-01
+  BTCUSDT   past=0.00347 future=0.00238
+  ETHUSDT   past=0.00596 future=0.00852
+  DOGEUSDT  past=0.00231 future=0.00355
+  per-date correlation: +0.50
+
+2020-03-11
+  BTCUSDT   past=0.01115 future=0.28632
+  ETHUSDT   past=0.03247 future=0.41619
+  DOGEUSDT  past=0.01292 future=0.10845
+  per-date correlation: +0.50
+
+Average per-date: +0.50
+Pooled: +0.89
+Data: Binance (CC BY-NC-SA 4.0). Demo only.
