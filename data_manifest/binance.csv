@@ -1,0 +1,2 @@
+]633;E;for f in data/raw/*.zip\x3b do   echo "$(date -u +%F),$base/$(basename $f),$(sha256sum $f | cut -d' ' -f1)"\x3b done >> data_manifest/binance.csv;419442c4-ec76-46d0-b015-08bca4bee00d]633;C2026-12-23,https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2024-12.zip,82ec90210f492694b9d01722f97f579108ee787968b8485b53d736ea735700da
+2026-12-23,https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2025-01.zip,3a3eb1b723d944deb4dbef5ae361bbe39340a17fe987fe22e397ef03dca268d2
