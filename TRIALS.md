@@ -1,0 +1,1 @@
+- 2026-12-23: run 1, demo_three_coins (BTC, ETH, DOGE; h=5; 2 dates)
