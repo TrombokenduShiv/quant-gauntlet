@@ -1,0 +1,1 @@
+- 2026-12-24: QC passed NaN/inf rows, and the panel could ingest files outside the manifest. Silent. Found by AI review; fixed (NaN case covered by test).
