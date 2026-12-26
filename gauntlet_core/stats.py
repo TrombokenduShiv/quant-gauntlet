@@ -5,6 +5,8 @@ from scipy.stats import rankdata
 
 
 def spearman(x, y):
+    if len(x) < 2:
+        return np.nan
     a, b = rankdata(x), rankdata(y)
     if np.ptp(a) == 0 or np.ptp(b) == 0:
         return np.nan

@@ -16,6 +16,10 @@ def return_matrix(bars, start=START, end=END):
     close = np.full((len(days), len(assets)), np.nan)
     rows = (bars["day"].to_numpy().astype("datetime64[D]") - days[0]).astype(int)
     cols = np.array([column[a] for a in bars["asset"]])
+    if (rows < 0).any() or (rows >= len(days)).any():
+        raise ValueError("bar outside the calendar")
+    if len(set(zip(rows, cols, strict=True))) != len(rows):
+        raise ValueError("duplicate asset day")
     close[rows, cols] = bars["close"].to_numpy()
     returns = np.full_like(close, np.nan)
     returns[1:] = np.log(close[1:] / close[:-1])
@@ -57,7 +61,7 @@ def features(returns, h, gap=0):
     }
 
 
-def date_mask(days, h):
+def date_mask(days, h, gap=0):
     """Dates t whose future window ends by 2024-12-31."""
-    last = np.datetime64(END) - np.timedelta64(h, "D")
+    last = np.datetime64(END) - np.timedelta64(h + gap, "D")
     return (days >= np.datetime64("2020-01-01")) & (days <= last)
