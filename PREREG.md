@@ -73,3 +73,4 @@ is frozen.
 ## Changes
 Any later change is listed here with date and reason.
 - 2026-12-23: ran a BTC/ETH/DOGE teaching demo (2020) before calibration and before committing the exclusion list. No claims use it; none of the three is in an excluded class.
+- 2026-12-25: clarifications before any result. Gaps count valid bars only. The market median uses all non-excluded assets. Jointly resampled series use their common dates.
