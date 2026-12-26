@@ -1,1 +1,2 @@
 - 2026-12-23: run 1, demo_three_coins (BTC, ETH, DOGE; h=5; 2 dates)
+- 2026-12-26T13:01:28+00:00 | universe | {"max_gap": 7, "min_bars": 90, "top": 50} | commit 34ca011 | manifest 03aa799be6f9 | ok

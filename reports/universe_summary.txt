@@ -1,0 +1,4 @@
+months 60 members per month 50 50
+distinct assets ever selected 291
+IDs created by relaunch gaps 6
+future canary passed
